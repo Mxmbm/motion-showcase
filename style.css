@@ -48,3 +48,5 @@ footer{align-items:center}footer>a.contact{font-size:15px;text-decoration:none}
 .card img{object-fit:cover}
 @media(max-width:850px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.gallery{column-gap:10px}}
+
+.player-stage{position:relative}

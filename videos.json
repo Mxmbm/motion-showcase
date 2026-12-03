@@ -33,19 +33,21 @@
     "id": "11",
     "title": "Casa grill",
     "category": "Motion",
-    "width": 1440,
+    "width": 1080,
     "height": 1080,
     "url": "https://www.youtube.com/watch?v=k1yEixOkesQ",
-    "poster": "assets/video-11.jpg"
+    "poster": "assets/video-11.jpg",
+    "sourceAspectRatio": 1.3333333333333333
   },
   {
     "id": "12",
     "title": "Price rises up",
     "category": "Motion",
-    "width": 1920,
-    "height": 1080,
+    "width": 1080,
+    "height": 1920,
     "url": "https://www.youtube.com/watch?v=ePA5FJFux6E",
-    "poster": "assets/video-12.jpg"
+    "poster": "assets/video-12.jpg",
+    "sourceAspectRatio": 1.7777777777777777
   },
   {
     "id": "2",
@@ -130,18 +132,20 @@
     "id": "14",
     "title": "Making of process",
     "category": "Motion",
-    "width": 1920,
-    "height": 1080,
+    "width": 1080,
+    "height": 1920,
     "url": "https://www.youtube.com/watch?v=_NAkYwEKqb8",
-    "poster": "assets/video-14.jpg"
+    "poster": "assets/video-14.jpg",
+    "sourceAspectRatio": 1.7777777777777777
   },
   {
     "id": "15",
     "title": "Leather Bags set",
     "category": "Motion",
-    "width": 1920,
-    "height": 1080,
+    "width": 1080,
+    "height": 1920,
     "url": "https://www.youtube.com/watch?v=oKwV7mM0aiQ",
-    "poster": "assets/video-15.jpg"
+    "poster": "assets/video-15.jpg",
+    "sourceAspectRatio": 1.7777777777777777
   }
 ]
