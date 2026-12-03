@@ -10,26 +10,6 @@
     "poster": "assets/video-3.jpg"
   },
   {
-    "id": "2",
-    "title": "999 · Awareness",
-    "category": "Brand",
-    "width": 1920,
-    "height": 1080,
-    "duration": 10,
-    "url": "https://www.youtube.com/watch?v=AurLiRJ-JXE",
-    "poster": "assets/video-2.jpg"
-  },
-  {
-    "id": "1",
-    "title": "Job bonus",
-    "category": "Campaign",
-    "width": 1080,
-    "height": 1920,
-    "duration": 25,
-    "url": "https://www.youtube.com/watch?v=fuaO87zejFA",
-    "poster": "assets/video-1.jpg"
-  },
-  {
     "id": "10",
     "title": "Arch · Showreel",
     "category": "Motion",
@@ -38,36 +18,6 @@
     "duration": 25,
     "url": "https://www.youtube.com/watch?v=FMrXWdIo-vE",
     "poster": "assets/video-10.jpg"
-  },
-  {
-    "id": "6",
-    "title": "The new 999",
-    "category": "Product",
-    "width": 1920,
-    "height": 1080,
-    "duration": 12,
-    "url": "https://www.youtube.com/watch?v=yf7kBIp238M",
-    "poster": "assets/video-6.jpg"
-  },
-  {
-    "id": "0",
-    "title": "Fair bidding",
-    "category": "Campaign",
-    "width": 1080,
-    "height": 1350,
-    "duration": 32,
-    "url": "https://www.youtube.com/watch?v=k9AribSdGM8",
-    "poster": "assets/video-0.jpg"
-  },
-  {
-    "id": "4",
-    "title": "La mulți ani, Chișinău",
-    "category": "Brand",
-    "width": 1080,
-    "height": 1920,
-    "duration": 12,
-    "url": "https://www.youtube.com/watch?v=xXQF_Pq9iY0",
-    "poster": "assets/video-4.jpg"
   },
   {
     "id": "9",
@@ -80,6 +30,44 @@
     "poster": "assets/video-9.jpg"
   },
   {
+    "id": "11",
+    "title": "Casa grill",
+    "category": "Motion",
+    "width": 1440,
+    "height": 1080,
+    "url": "https://www.youtube.com/watch?v=k1yEixOkesQ",
+    "poster": "assets/video-11.jpg"
+  },
+  {
+    "id": "12",
+    "title": "Price rises up",
+    "category": "Motion",
+    "width": 1920,
+    "height": 1080,
+    "url": "https://www.youtube.com/watch?v=ePA5FJFux6E",
+    "poster": "assets/video-12.jpg"
+  },
+  {
+    "id": "2",
+    "title": "999 · Awareness",
+    "category": "Brand",
+    "width": 1920,
+    "height": 1080,
+    "duration": 10,
+    "url": "https://www.youtube.com/watch?v=AurLiRJ-JXE",
+    "poster": "assets/video-2.jpg"
+  },
+  {
+    "id": "6",
+    "title": "The new 999",
+    "category": "Product",
+    "width": 1920,
+    "height": 1080,
+    "duration": 12,
+    "url": "https://www.youtube.com/watch?v=yf7kBIp238M",
+    "poster": "assets/video-6.jpg"
+  },
+  {
     "id": "7",
     "title": "The new 999 · Social",
     "category": "Product",
@@ -90,6 +78,35 @@
     "poster": "assets/video-7.jpg"
   },
   {
+    "id": "13",
+    "title": "Directions",
+    "category": "Motion",
+    "width": 1920,
+    "height": 1080,
+    "url": "https://www.youtube.com/watch?v=y56ejXG5rjU",
+    "poster": "assets/video-13.jpg"
+  },
+  {
+    "id": "1",
+    "title": "Job bonus",
+    "category": "Campaign",
+    "width": 1080,
+    "height": 1920,
+    "duration": 25,
+    "url": "https://www.youtube.com/watch?v=fuaO87zejFA",
+    "poster": "assets/video-1.jpg"
+  },
+  {
+    "id": "0",
+    "title": "Fair bidding",
+    "category": "Campaign",
+    "width": 1080,
+    "height": 1350,
+    "duration": 32,
+    "url": "https://www.youtube.com/watch?v=k9AribSdGM8",
+    "poster": "assets/video-0.jpg"
+  },
+  {
     "id": "8",
     "title": "Light gray",
     "category": "Motion",
@@ -98,5 +115,33 @@
     "duration": 22,
     "url": "https://www.youtube.com/watch?v=P9oatwIrEg4",
     "poster": "assets/video-8.jpg"
+  },
+  {
+    "id": "4",
+    "title": "La mulți ani, Chișinău",
+    "category": "Brand",
+    "width": 1080,
+    "height": 1920,
+    "duration": 12,
+    "url": "https://www.youtube.com/watch?v=xXQF_Pq9iY0",
+    "poster": "assets/video-4.jpg"
+  },
+  {
+    "id": "14",
+    "title": "Making of process",
+    "category": "Motion",
+    "width": 1920,
+    "height": 1080,
+    "url": "https://www.youtube.com/watch?v=_NAkYwEKqb8",
+    "poster": "assets/video-14.jpg"
+  },
+  {
+    "id": "15",
+    "title": "Leather Bags set",
+    "category": "Motion",
+    "width": 1920,
+    "height": 1080,
+    "url": "https://www.youtube.com/watch?v=oKwV7mM0aiQ",
+    "poster": "assets/video-15.jpg"
   }
 ]
