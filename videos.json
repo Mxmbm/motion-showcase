@@ -99,16 +99,6 @@
     "poster": "assets/video-8.jpg"
   },
   {
-    "id": "1",
-    "title": "Job bonus",
-    "category": "Campaign",
-    "width": 1080,
-    "height": 1920,
-    "duration": 25,
-    "url": "https://www.youtube.com/watch?v=fuaO87zejFA",
-    "poster": "assets/video-1.jpg"
-  },
-  {
     "id": "15",
     "title": "Leather Bags set",
     "category": "Motion",
@@ -117,5 +107,15 @@
     "url": "https://www.youtube.com/watch?v=oKwV7mM0aiQ",
     "poster": "assets/video-15.jpg",
     "sourceAspectRatio": 1.7777777777777777
+  },
+  {
+    "id": "1",
+    "title": "Job bonus",
+    "category": "Campaign",
+    "width": 1080,
+    "height": 1920,
+    "duration": 25,
+    "url": "https://www.youtube.com/watch?v=fuaO87zejFA",
+    "poster": "assets/video-1.jpg"
   }
 ]
