@@ -69,14 +69,14 @@
     "poster": "assets/video-13.jpg"
   },
   {
-    "id": "1",
-    "title": "Job bonus",
-    "category": "Campaign",
+    "id": "14",
+    "title": "Making of process",
+    "category": "Motion",
     "width": 1080,
     "height": 1920,
-    "duration": 25,
-    "url": "https://www.youtube.com/watch?v=fuaO87zejFA",
-    "poster": "assets/video-1.jpg"
+    "url": "https://www.youtube.com/watch?v=_NAkYwEKqb8",
+    "poster": "assets/video-14.jpg",
+    "sourceAspectRatio": 1.7777777777777777
   },
   {
     "id": "0",
@@ -99,14 +99,14 @@
     "poster": "assets/video-8.jpg"
   },
   {
-    "id": "14",
-    "title": "Making of process",
-    "category": "Motion",
+    "id": "1",
+    "title": "Job bonus",
+    "category": "Campaign",
     "width": 1080,
     "height": 1920,
-    "url": "https://www.youtube.com/watch?v=_NAkYwEKqb8",
-    "poster": "assets/video-14.jpg",
-    "sourceAspectRatio": 1.7777777777777777
+    "duration": 25,
+    "url": "https://www.youtube.com/watch?v=fuaO87zejFA",
+    "poster": "assets/video-1.jpg"
   },
   {
     "id": "15",
