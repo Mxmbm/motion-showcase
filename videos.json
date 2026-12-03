@@ -50,16 +50,6 @@
     "sourceAspectRatio": 1.7777777777777777
   },
   {
-    "id": "2",
-    "title": "999 · Awareness",
-    "category": "Brand",
-    "width": 1920,
-    "height": 1080,
-    "duration": 10,
-    "url": "https://www.youtube.com/watch?v=AurLiRJ-JXE",
-    "poster": "assets/video-2.jpg"
-  },
-  {
     "id": "6",
     "title": "The new 999",
     "category": "Product",
@@ -68,16 +58,6 @@
     "duration": 12,
     "url": "https://www.youtube.com/watch?v=yf7kBIp238M",
     "poster": "assets/video-6.jpg"
-  },
-  {
-    "id": "7",
-    "title": "The new 999 · Social",
-    "category": "Product",
-    "width": 1080,
-    "height": 1350,
-    "duration": 12,
-    "url": "https://www.youtube.com/watch?v=dmt9jUXbnng",
-    "poster": "assets/video-7.jpg"
   },
   {
     "id": "13",
@@ -117,16 +97,6 @@
     "duration": 22,
     "url": "https://www.youtube.com/watch?v=P9oatwIrEg4",
     "poster": "assets/video-8.jpg"
-  },
-  {
-    "id": "4",
-    "title": "La mulți ani, Chișinău",
-    "category": "Brand",
-    "width": 1080,
-    "height": 1920,
-    "duration": 12,
-    "url": "https://www.youtube.com/watch?v=xXQF_Pq9iY0",
-    "poster": "assets/video-4.jpg"
   },
   {
     "id": "14",
