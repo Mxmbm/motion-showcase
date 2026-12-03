@@ -117,5 +117,14 @@
     "duration": 25,
     "url": "https://www.youtube.com/watch?v=fuaO87zejFA",
     "poster": "assets/video-1.jpg"
+  },
+  {
+    "id": "16",
+    "title": "Chisinau Marathon Ads",
+    "category": "Campaign",
+    "width": 1440,
+    "height": 1080,
+    "url": "https://www.youtube.com/watch?v=QCIZ908Kex0",
+    "poster": "assets/video-16.jpg"
   }
 ]
